@@ -1,0 +1,9 @@
+
+=LET(
+ customer,A2,
+ latest,MAXIFS($B$2:$B$100000,$A$2:$A$100000,customer),
+ XLOOKUP(1,
+ ($A$2:$A$100000=customer)*($B$2:$B$100000=latest),
+ IF($E$2:$E$100000<>"",$E$2:$E$100000,$F$2:$F$100000)
+ )
+)
