@@ -8,3 +8,9 @@ Restriction code 38 (Suspicious Mule) accounts for 82 accounts (29.9%).
 Restriction code 37 (Confirmed Mule) accounts for 24 accounts (8.8%).
 Restriction code 32 (Money Laundering) and 35 (Victimized) have one account each.
 Restriction code 50 (Final Exit/Death) has one account, while 3 accounts are marked as Account Closed.
+
+217 transactions (47.5%) are classified as Genuine Confirmed.
+69 transactions (15.1%) are confirmed External Fraud – Money Mule.
+130 transactions (28.4%) remain Suspicious and require further investigation.
+41 transactions (9%) are classified as Clear.
+Only 69 transactions are explicitly classified as confirmed fraud under the displayed categories.
