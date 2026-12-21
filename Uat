@@ -1,0 +1,8 @@
+3. IBAN Account Number: IBAN Account Number is populated with the same value as Account Number. Both fields should have their respective values.
+4. E-Service Session ID: E-Service Session ID is coming as blank/null in the transaction output.
+5. Transaction Type: Transaction Type field appears to be populated with Device ID instead of the actual transaction type.
+6. Layout Mismatch: Actual transaction output does not match the expected layout structure. Field mapping and sequence need to be verified.
+7. Transaction Type Filter: Transaction Type checkbox filter should be selected by default for all Financial Transactions.
+Login
+8. Application ID / Session ID: Application ID is incorrectly populated in the Session ID field. Both fields should have their respective values.
+9. Layout Mismatch: Login transaction output does not match the expected layout. Field sequence and mapping need to be verified.
