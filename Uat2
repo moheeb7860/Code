@@ -1,0 +1,8 @@
+UAT Observations
+1. Beneficiary Bank Wallet Name: Move this column to appear after the E Services Session ID column.
+2. Transaction Type Filter: Add a filter with two options:
+Financial (F)
+Non-Financial (N)
+Default selection should be Financial.
+3. Original Transaction Type Filter: Add a separate dropdown filter to filter transactions by original transaction type (e.g., F2.1, F2.2, F2.3, F6.1, F6.2, F6.3, etc.).
+4. Login Session Transaction & Trusted Device Status: Move both columns to the end of the report.
